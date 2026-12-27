@@ -27,11 +27,13 @@ DOMAIN-SUFFIX,ccb.cn
 
 # 交通银行
 DOMAIN-SUFFIX,bankcomm.com
+DOMAIN-SUFFIX,bankcomm.cn
 DOMAIN-SUFFIX,bocom.cn
 DOMAIN-SUFFIX,95559.com.cn
 
 # 上海浦东发展银行
 DOMAIN-SUFFIX,spdb.com.cn
+DOMAIN-SUFFIX,spdbccc.com.cn
 DOMAIN-SUFFIX,95528.cn
 
 # 中国民生银行
@@ -40,6 +42,7 @@ DOMAIN-SUFFIX,cmbc.cn
 
 # 中信银行
 DOMAIN-SUFFIX,citicbank.com
+DOMAIN-SUFFIX,ecitic.com
 
 # 中国光大银行
 DOMAIN-SUFFIX,cebbank.com

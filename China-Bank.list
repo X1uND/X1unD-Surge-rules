@@ -50,3 +50,12 @@ DOMAIN-SUFFIX,psbc.com
 # 中国农业银行
 DOMAIN-SUFFIX,abchina.com
 DOMAIN-SUFFIX,abchina.com.cn
+
+# 平安银行
+DOMAIN-SUFFIX,pingan.com
+
+# 广发银行
+DOMAIN-SUFFIX,cgbchina.com.cn
+
+# 上海银行
+DOMAIN-SUFFIX,bosc.cn

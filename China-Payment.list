@@ -2,6 +2,7 @@
 
 # > Alipay
 DOMAIN-SUFFIX,alipay.com
+DOMAIN-SUFFIX,alipayobjects.com
 
 # > JD Pay
 DOMAIN-SUFFIX,jdpay.com
@@ -11,3 +12,5 @@ DOMAIN-SUFFIX,tenpay.com
 
 # > UnionPay / Yunshanfu
 DOMAIN-SUFFIX,95516.com
+DOMAIN-SUFFIX,unionpay.com
+DOMAIN-SUFFIX,unionpayintl.com

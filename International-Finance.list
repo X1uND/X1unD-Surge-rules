@@ -6,6 +6,7 @@ DOMAIN-SUFFIX,ifastfinancial.com.cn
 
 # iFAST Core / Central
 DOMAIN-SUFFIX,ifastnetwork.com
+DOMAIN-SUFFIX,ifastfinancial.com.hk
 
 # iFAST Corporation
 DOMAIN-SUFFIX,ifastcorp.com
@@ -14,10 +15,12 @@ DOMAIN-SUFFIX,ifastcorp.com
 DOMAIN-SUFFIX,fsm.global
 DOMAIN-SUFFIX,fsmone.com
 DOMAIN-SUFFIX,fundsupermart.com
+DOMAIN-SUFFIX,fundsupermart.com.hk
 
 # iFAST Global Markets
 DOMAIN-SUFFIX,ifastgm.com
 DOMAIN-SUFFIX,ifastgm.com.sg
+DOMAIN-SUFFIX,ifastgm.com.hk
 
 # iFAST Global Bank
 DOMAIN-SUFFIX,ifastgb.com
